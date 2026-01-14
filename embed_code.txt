@@ -1,0 +1,13 @@
+Video URL:
+https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/5ca22fb0e7b3d3f7/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/5ca22fb0e7b3d3f7/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/N2c9tZTL/Toonworld4all-Dr-Stone-S03-E19-1080p-x265-10bit-Blu-Ray-Multi-Audio-ESub-thumbnail.jpg
+
+Subtitles:
+  - eng (Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ab78c4fa1c74bba9_eng_0.ass
+  - eng (Dialogue): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8f5e77b6b0780e0a_eng_1.ass
+  - eng (Subtitle 3): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ecc498e53cb87003_eng_2.ass
